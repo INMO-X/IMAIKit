@@ -20,7 +20,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'IMAIKit', :git => 'https://github.com/INMO-X/IMAIKit.git', :tag => '0.1.2'
+  pod 'IMAIKit', :git => 'https://github.com/INMO-X/IMAIKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|
@@ -44,7 +44,7 @@ end
 
 ## 示例
 
-[Example/](Example/) 用 tag `0.1.2` 绑定用户、写入并读取一条会话记录、切换 AI 偏好，并检查 Opus 编码器可用。
+[Example/](Example/) 用 tag `0.1.5` 绑定用户、写入并读取一条会话记录、切换 AI 偏好，并检查 Opus 编码器可用。
 
 ```bash
 cd Example

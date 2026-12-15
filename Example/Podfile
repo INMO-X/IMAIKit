@@ -3,7 +3,7 @@ use_frameworks! :linkage => :static
 
 target 'IMAIKit_Example' do
   # pod 'IMAIKit', :path => '../'
-  pod 'IMAIKit', :git => 'https://github.com/INMO-X/IMAIKit.git', :tag => '0.1.2'
+  pod 'IMAIKit', :git => 'https://github.com/INMO-X/IMAIKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|

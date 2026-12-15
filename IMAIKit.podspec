@@ -5,7 +5,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'IMAIKit'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'INMO X AI realtime voice and conversation store SDK (static XCFramework)'
   s.description      = <<-DESC
   INMO X 无 UI 的 AI 能力 SDK 静态二进制：实时语音对话（WSS）、Opus 编解码与 TTS 播放、

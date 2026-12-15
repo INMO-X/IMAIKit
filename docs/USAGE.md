@@ -9,7 +9,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static   # dynamic 也可以
 
 target 'YourApp' do
-  pod 'IMAIKit', :git => 'https://github.com/INMO-X/IMAIKit.git', :tag => '0.1.2'
+  pod 'IMAIKit', :git => 'https://github.com/INMO-X/IMAIKit.git', :tag => '0.1.5'
 end
 ```
 
